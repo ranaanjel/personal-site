@@ -109,9 +109,10 @@ function Year({ text }: { text: string }) {
           update2026.map((item, index) => {
             let text = item.value;
             let date = item.date;
+            let link = item.link;
 
             return <div key={index}>
-              <UpdateDate text={text} date={date}></UpdateDate>
+              <UpdateDate text={text} date={date} link={link}></UpdateDate>
             </div>
           })
         }
